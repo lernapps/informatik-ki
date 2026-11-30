@@ -20,9 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=was-heisst-vier`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/lernen/das-brauchst-du/?via=tutor#was-heisst-vier`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -50,3 +52,22 @@ In diesem Kapitel trainierst du eine Maschine mit Beispielen. Dafür brauchst du
   durch ihre Deutung zu Information werden.
 - **Daten interpretieren:** Ich kann Daten in ihrem Zusammenhang deuten, zum Beispiel erkennen, ob die Zahl
   21 ein Alter, eine Temperatur oder eine Uhrzeit ist.
+
+### Ein Beispiel für Daten und Deutung
+
+Auf einem Zettel im Tierheim steht nur „klein“. Das sind **Daten**. Erst wenn du weißt, dass es um die Größe
+eines Hundes geht, wird daraus eine **Information**: Der Hund ist klein.
+
+- Aufgabe `was-heisst-vier` (unten)
+
+### Aufgabe was-heisst-vier
+
+- Aufgabe: Auf einem Zettel im Tierheim steht nur die Zahl „4“. Was bedeutet sie?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Das weißt du erst, wenn du weißt, worum es geht. – Ohne Zusammenhang ist „4“ nur eine Angabe ohne Bedeutung. Es kann ein Alter, eine Anzahl oder eine Zimmernummer sein.
+  - ✗ Ein Hund ist 4 Jahre alt. – Das kann sein. Auf dem Zettel steht aber nicht, dass es um ein Alter geht.
+  - ✗ Im Tierheim leben 4 Katzen. – Auch das kann sein. Ohne Zusammenhang kannst du es aber nicht wissen.
+- Lösung: Das weißt du erst, wenn du weißt, worum es geht.
+- Erklärung: Daten werden erst zur Information, wenn du ihren Zusammenhang kennst.
+- Link: [../?via=tutor#was-heisst-vier](../?via=tutor#was-heisst-vier)
