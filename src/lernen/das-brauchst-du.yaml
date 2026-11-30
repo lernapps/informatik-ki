@@ -34,35 +34,17 @@ blocks:
   - type: section
     id: beispiel
     title:
-      de: Ein Beispiel aus dem Tierheim
-      en: An example from the animal shelter
+      de: Ein Beispiel für Daten und Deutung
+      en: An example of data and interpretation
     blocks:
       - type: text
         text:
           de: |
             Auf einem Zettel im Tierheim steht nur „klein“. Das sind **Daten**. Erst wenn du weißt, dass es um die Größe
-            des Hundes Waldi geht, wird daraus eine **Information**: Waldi ist klein.
-
-            Auf den Tierkarten in diesem Kapitel stehen solche Daten: Ohren, Schnauze, Größe und Pupillen. Du deutest
-            sie im Zusammenhang, wie bei Waldis Karte. Auf der nächsten Seite suchst du zuerst KI in deinem Alltag.
+            eines Hundes geht, wird daraus eine **Information**: Der Hund ist klein.
           en: |
             A note at the animal shelter just says “small”. That is **data**. Only when you know that it is about the
-            size of the dog Waldi does it become **information**: Waldi is small. (The animals in this app have German
-            names. Krümel, said “KREW-mel”, means “crumb”.)
-
-            The animal cards in this chapter carry data like this: ears, snout, size and pupils. You interpret it in
-            context, as with Waldi's card. On the next page you first look for AI in your everyday life.
-      - type: vue-component
-        component: Tierkarten
-        props:
-          tiere: { data: tiere }
-          nummern: [9]
-          etikett: true
-          katze: { de: Katze, en: cat }
-          hund: { de: Hund, en: dog }
-        nojs:
-          de: "Waldis Karte: ein gezeichneter Hund mit hängenden Ohren, langer Schnauze, klein, mit runden Pupillen."
-          en: "Waldi's card: a drawn dog with floppy ears, a long snout, small, with round pupils."
+            size of a dog does it become **information**: The dog is small.
       - type: single-choice
         id: was-heisst-vier
         text:

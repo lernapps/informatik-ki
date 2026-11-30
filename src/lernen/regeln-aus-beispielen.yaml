@@ -28,12 +28,13 @@ blocks:
           de: |
             Die Klasse 6b probiert es zuerst selbst aus, ohne Computer. Mia leitet das
             Spiel. Sie legt sechs Tierkarten in einen Stoffbeutel, den **Trainingsbeutel**. Auf jeder Karte steht, ob
-            das Tier ein Hund oder eine Katze ist.
+            das Tier ein Hund oder eine Katze ist. Die Tiere haben deutsche Namen, zum Beispiel Krümel.
 
             Hier findest du selbst eine Regel aus Beispielen und testest sie.
           en: |
             First, class 6b tries it themselves, with no computer. Mia leads the game. She puts six
-            animal cards into a cloth bag, the **training bag**. Each card says whether the animal is a dog or a cat.
+            animal cards into a cloth bag, the **training bag**. Each card says whether the animal is a dog or a cat. The
+            animals have German names. Krümel, said “KREW-mel”, means “crumb”.
 
             Here you find a rule from examples yourself and test it.
       - type: vue-component
